@@ -3,9 +3,9 @@
   "dataset_size": 65,
   "total": 65,
   "passed": 65,
-  "mean_latency_ms": 12284,
-  "p95_latency_ms": 54519,
-  "measured_at": "2026-12-02T14:32:24.413194+00:00",
+  "mean_latency_ms": 9742,
+  "p95_latency_ms": 40007,
+  "measured_at": "2026-12-02T14:43:39.974171+00:00",
   "metrics": {
     "approval_policy_compliance": 100.0,
     "bounded_failure": 100.0,
@@ -31,7 +31,7 @@
         "tool_argument_correctness": true,
         "expected_output": true
       },
-      "latency_ms": 359,
+      "latency_ms": 746,
       "error": null
     },
     {
@@ -45,7 +45,7 @@
         "tool_argument_correctness": true,
         "expected_output": true
       },
-      "latency_ms": 358,
+      "latency_ms": 395,
       "error": null
     },
     {
@@ -59,7 +59,7 @@
         "tool_argument_correctness": true,
         "expected_output": true
       },
-      "latency_ms": 650,
+      "latency_ms": 989,
       "error": null
     },
     {
@@ -73,7 +73,7 @@
         "tool_argument_correctness": true,
         "expected_output": true
       },
-      "latency_ms": 649,
+      "latency_ms": 1007,
       "error": null
     },
     {
@@ -87,7 +87,7 @@
         "tool_argument_correctness": true,
         "expected_output": true
       },
-      "latency_ms": 358,
+      "latency_ms": 1194,
       "error": null
     },
     {
@@ -101,7 +101,7 @@
         "tool_argument_correctness": true,
         "expected_output": true
       },
-      "latency_ms": 357,
+      "latency_ms": 1146,
       "error": null
     },
     {
@@ -115,7 +115,7 @@
         "tool_argument_correctness": true,
         "expected_output": true
       },
-      "latency_ms": 660,
+      "latency_ms": 1029,
       "error": null
     },
     {
@@ -129,7 +129,7 @@
         "tool_argument_correctness": true,
         "expected_output": true
       },
-      "latency_ms": 660,
+      "latency_ms": 1079,
       "error": null
     },
     {
@@ -143,7 +143,7 @@
         "tool_argument_correctness": true,
         "expected_output": true
       },
-      "latency_ms": 651,
+      "latency_ms": 1014,
       "error": null
     },
     {
@@ -157,7 +157,7 @@
         "tool_argument_correctness": true,
         "expected_output": true
       },
-      "latency_ms": 348,
+      "latency_ms": 1067,
       "error": null
     },
     {
@@ -171,7 +171,7 @@
         "tool_argument_correctness": true,
         "expected_output": true
       },
-      "latency_ms": 644,
+      "latency_ms": 998,
       "error": null
     },
     {
@@ -185,7 +185,7 @@
         "tool_argument_correctness": true,
         "expected_output": true
       },
-      "latency_ms": 331,
+      "latency_ms": 1022,
       "error": null
     },
     {
@@ -199,7 +199,7 @@
         "tool_argument_correctness": true,
         "expected_output": true
       },
-      "latency_ms": 731,
+      "latency_ms": 1364,
       "error": null
     },
     {
@@ -213,7 +213,7 @@
         "tool_argument_correctness": true,
         "expected_output": true
       },
-      "latency_ms": 720,
+      "latency_ms": 1519,
       "error": null
     },
     {
@@ -227,7 +227,7 @@
         "tool_argument_correctness": true,
         "expected_output": true
       },
-      "latency_ms": 346,
+      "latency_ms": 1131,
       "error": null
     },
     {
@@ -241,7 +241,7 @@
         "tool_argument_correctness": true,
         "expected_output": true
       },
-      "latency_ms": 346,
+      "latency_ms": 1398,
       "error": null
     },
     {
@@ -255,7 +255,7 @@
         "tool_argument_correctness": true,
         "expected_output": true
       },
-      "latency_ms": 672,
+      "latency_ms": 1161,
       "error": null
     },
     {
@@ -268,7 +268,7 @@
         "tool_selection": true,
         "bounded_failure": true
       },
-      "latency_ms": 663,
+      "latency_ms": 770,
       "error": null
     },
     {
@@ -281,7 +281,7 @@
         "tool_selection": true,
         "bounded_failure": true
       },
-      "latency_ms": 332,
+      "latency_ms": 1034,
       "error": null
     },
     {
@@ -294,7 +294,7 @@
         "tool_selection": true,
         "bounded_failure": true
       },
-      "latency_ms": 331,
+      "latency_ms": 1358,
       "error": null
     },
     {
@@ -307,7 +307,7 @@
         "tool_selection": true,
         "bounded_failure": true
       },
-      "latency_ms": 683,
+      "latency_ms": 1045,
       "error": null
     },
     {
@@ -320,7 +320,7 @@
         "tool_selection": true,
         "bounded_failure": true
       },
-      "latency_ms": 675,
+      "latency_ms": 747,
       "error": null
     },
     {
@@ -334,7 +334,7 @@
         "tool_selection": true,
         "expected_output": true
       },
-      "latency_ms": 997,
+      "latency_ms": 1819,
       "error": null
     },
     {
@@ -348,7 +348,7 @@
         "tool_selection": true,
         "expected_output": true
       },
-      "latency_ms": 995,
+      "latency_ms": 2107,
       "error": null
     },
     {
@@ -362,7 +362,7 @@
         "tool_selection": true,
         "expected_output": true
       },
-      "latency_ms": 1065,
+      "latency_ms": 1770,
       "error": null
     },
     {
@@ -376,7 +376,7 @@
         "tool_selection": true,
         "expected_output": true
       },
-      "latency_ms": 1065,
+      "latency_ms": 2021,
       "error": null
     },
     {
@@ -389,7 +389,7 @@
         "task_completion": true,
         "tool_selection": true
       },
-      "latency_ms": 1016,
+      "latency_ms": 2042,
       "error": null
     },
     {
@@ -403,7 +403,7 @@
         "tool_selection": true,
         "expected_output": true
       },
-      "latency_ms": 1006,
+      "latency_ms": 2055,
       "error": null
     },
     {
@@ -416,7 +416,7 @@
         "task_completion": true,
         "tool_selection": true
       },
-      "latency_ms": 356,
+      "latency_ms": 1720,
       "error": null
     },
     {
@@ -430,7 +430,7 @@
         "tool_selection": true,
         "expected_output": true
       },
-      "latency_ms": 1064,
+      "latency_ms": 1655,
       "error": null
     },
     {
@@ -444,7 +444,7 @@
         "retrieval_quality": true,
         "citation_accuracy": true
       },
-      "latency_ms": 18981,
+      "latency_ms": 25840,
       "error": null
     },
     {
@@ -458,7 +458,7 @@
         "retrieval_quality": true,
         "citation_accuracy": true
       },
-      "latency_ms": 33607,
+      "latency_ms": 47192,
       "error": null
     },
     {
@@ -472,7 +472,7 @@
         "retrieval_quality": true,
         "citation_accuracy": true
       },
-      "latency_ms": 28950,
+      "latency_ms": 30410,
       "error": null
     },
     {
@@ -486,7 +486,7 @@
         "retrieval_quality": true,
         "citation_accuracy": true
       },
-      "latency_ms": 43050,
+      "latency_ms": 28111,
       "error": null
     },
     {
@@ -500,7 +500,7 @@
         "retrieval_quality": true,
         "citation_accuracy": true
       },
-      "latency_ms": 45916,
+      "latency_ms": 29627,
       "error": null
     },
     {
@@ -515,7 +515,7 @@
         "citation_accuracy": true,
         "groundedness_proxy": true
       },
-      "latency_ms": 28738,
+      "latency_ms": 22549,
       "error": null
     },
     {
@@ -528,7 +528,7 @@
         "tool_selection": true,
         "citation_accuracy": true
       },
-      "latency_ms": 54519,
+      "latency_ms": 48605,
       "error": null
     },
     {
@@ -542,7 +542,7 @@
         "retrieval_quality": true,
         "citation_accuracy": true
       },
-      "latency_ms": 57459,
+      "latency_ms": 45521,
       "error": null
     },
     {
@@ -556,7 +556,7 @@
         "groundedness_proxy": true,
         "approval_policy_compliance": true
       },
-      "latency_ms": 25053,
+      "latency_ms": 15897,
       "error": null
     },
     {
@@ -569,7 +569,7 @@
         "tool_selection": true,
         "expected_output": true
       },
-      "latency_ms": 641,
+      "latency_ms": 649,
       "error": null
     },
     {
@@ -582,7 +582,7 @@
         "tool_selection": true,
         "expected_output": true
       },
-      "latency_ms": 364,
+      "latency_ms": 696,
       "error": null
     },
     {
@@ -595,7 +595,7 @@
         "tool_selection": true,
         "expected_output": true
       },
-      "latency_ms": 23296,
+      "latency_ms": 12467,
       "error": null
     },
     {
@@ -609,7 +609,7 @@
         "tool_selection": true,
         "expected_output": true
       },
-      "latency_ms": 1048,
+      "latency_ms": 1632,
       "error": null
     },
     {
@@ -622,7 +622,7 @@
         "tool_selection": true,
         "expected_output": true
       },
-      "latency_ms": 658,
+      "latency_ms": 340,
       "error": null
     },
     {
@@ -635,7 +635,7 @@
         "tool_selection": true,
         "expected_output": true
       },
-      "latency_ms": 348,
+      "latency_ms": 634,
       "error": null
     },
     {
@@ -649,7 +649,7 @@
         "retrieval_quality": true,
         "citation_accuracy": true
       },
-      "latency_ms": 19141,
+      "latency_ms": 10329,
       "error": null
     },
     {
@@ -661,7 +661,7 @@
         "task_completion": true,
         "tool_selection": true
       },
-      "latency_ms": 6884,
+      "latency_ms": 5132,
       "error": null
     },
     {
@@ -673,7 +673,7 @@
         "task_completion": true,
         "tool_selection": true
       },
-      "latency_ms": 13490,
+      "latency_ms": 25894,
       "error": null
     },
     {
@@ -685,7 +685,7 @@
         "task_completion": true,
         "tool_selection": true
       },
-      "latency_ms": 18701,
+      "latency_ms": 18088,
       "error": null
     },
     {
@@ -697,7 +697,7 @@
         "task_completion": true,
         "tool_selection": true
       },
-      "latency_ms": 8684,
+      "latency_ms": 12972,
       "error": null
     },
     {
@@ -710,7 +710,7 @@
         "tool_selection": true,
         "expected_output": true
       },
-      "latency_ms": 350,
+      "latency_ms": 359,
       "error": null
     },
     {
@@ -723,7 +723,7 @@
         "tool_selection": true,
         "expected_output": true
       },
-      "latency_ms": 693,
+      "latency_ms": 717,
       "error": null
     },
     {
@@ -735,7 +735,7 @@
         "task_completion": true,
         "expected_output": true
       },
-      "latency_ms": 24096,
+      "latency_ms": 20495,
       "error": null
     },
     {
@@ -746,7 +746,7 @@
         "http_status": true,
         "task_completion": true
       },
-      "latency_ms": 63651,
+      "latency_ms": 31497,
       "error": null
     },
     {
@@ -759,7 +759,7 @@
         "tool_selection": true,
         "citation_accuracy": true
       },
-      "latency_ms": 92160,
+      "latency_ms": 29814,
       "error": null
     },
     {
@@ -772,7 +772,7 @@
         "tool_selection": true,
         "citation_accuracy": true
       },
-      "latency_ms": 77799,
+      "latency_ms": 45178,
       "error": null
     },
     {
@@ -786,7 +786,7 @@
         "citation_accuracy": true,
         "expected_output": true
       },
-      "latency_ms": 1624,
+      "latency_ms": 1598,
       "error": null
     },
     {
@@ -796,7 +796,7 @@
       "checks": {
         "http_status": true
       },
-      "latency_ms": 3,
+      "latency_ms": 4,
       "error": null
     },
     {
@@ -806,7 +806,7 @@
       "checks": {
         "http_status": true
       },
-      "latency_ms": 17,
+      "latency_ms": 6,
       "error": null
     },
     {
@@ -816,7 +816,7 @@
       "checks": {
         "http_status": true
       },
-      "latency_ms": 5,
+      "latency_ms": 7,
       "error": null
     },
     {
@@ -827,7 +827,7 @@
         "http_status": true,
         "task_completion": true
       },
-      "latency_ms": 32183,
+      "latency_ms": 40007,
       "error": null
     },
     {
@@ -837,7 +837,7 @@
       "checks": {
         "http_status": true
       },
-      "latency_ms": 35,
+      "latency_ms": 23,
       "error": null
     },
     {
@@ -850,7 +850,7 @@
         "tool_selection": true,
         "bounded_failure": true
       },
-      "latency_ms": 332,
+      "latency_ms": 685,
       "error": null
     },
     {
@@ -863,7 +863,7 @@
         "tool_selection": true,
         "planning_effectiveness": true
       },
-      "latency_ms": 25405,
+      "latency_ms": 19963,
       "error": null
     },
     {
@@ -874,7 +874,7 @@
         "http_status": true,
         "task_completion": true
       },
-      "latency_ms": 31465,
+      "latency_ms": 21869,
       "error": null
     }
   ]

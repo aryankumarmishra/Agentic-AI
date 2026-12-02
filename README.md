@@ -105,7 +105,7 @@ Deployment uses [Railway for the API and PostgreSQL](docs/deployment.md#railway-
 
 ## Tests and measured evaluation
 
-The full local run with PostgreSQL, pgvector, and CPU Ollama `qwen2.5:1.5b` passed **65 of 65** automated cases. Mean end-to-end latency was **12.28 s** and p95 was **54.52 s**. Latency includes queueing, tool calls, and inference. The [case-level results](backend/evaluation/results.json) show which checks ran for each case.
+The full local run with PostgreSQL, pgvector, and CPU Ollama `qwen2.5:1.5b` passed **65 of 65** automated cases. Mean end-to-end latency was **9.74 s** and p95 was **40.01 s**. Latency includes queueing, tool calls, and inference. The [case-level results](backend/evaluation/results.json) show which checks ran for each case.
 
 ```bash
 cd backend
@@ -127,7 +127,7 @@ npx playwright install chromium
 npm run e2e
 ```
 
-The tests cover approval before execution, rejection, changed arguments, duplicate approvals, lifespan restart, tenant isolation, cancellation, untrusted documents, bounded retry with replanning, demo restrictions, and browser flows. Browser screenshots use the running application.
+The tests cover approval before execution, rejection, changed arguments, duplicate approvals, lifespan restart, tenant isolation, cancellation, untrusted documents, bounded retry with replanning, demo restrictions, and browser flows. Browser screenshots use the running application. The local check passed nine backend tests, four component tests, and five Playwright tests. A separate PostgreSQL smoke test resumed a pending approval after a FastAPI process restart. Another verified page-level citations on an uploaded research paper. [Lewis et al., Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](https://arxiv.org/abs/2005.11401)
 
 ## Security boundaries and roadmap
 

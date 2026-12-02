@@ -12,7 +12,7 @@ flowchart LR
     Policy -->|"Medium or high risk"| Gate["Exact-argument approval"]
     Gate -->|"Wait and restore"| CP[("Persistent checkpoints")]
     Gate -->|"Approved"| Ledger["Action reservation and result ledger"]
-    Policy -->|"Low risk"| Tools["Read-only tools"]
+    Policy -->|"Low risk"| Tools["Tool execution"]
     Ledger --> Tools
     Tools --> RAG["Documents and semantic memory"]
     RAG --> DB

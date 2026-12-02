@@ -516,7 +516,7 @@ def edit_approval(approval_id: str, body: Edited, user=Depends(authenticate)):
         if not changed:
             raise HTTPException(409, "This approval was already updated.")
         edited = db.get(Approval, new_id)
-        record(db, row.task_id, "approval", approval_id=new_id, risk=row.risk, tool=row.tool,
+        record(db, row.task_id, "approval", approval_id=new_id, risk=row.risk, tool=row.tool, step=row.step,
                message="Request edited; review the new arguments")
         return workflow.approval_details(edited)
 

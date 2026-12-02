@@ -332,3 +332,8 @@ progress { width: 58px; height: 7px; accent-color: var(--cyan); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }
+
+.plan-overview { padding: 8px 12px; border-bottom: 1px solid var(--line-soft); }
+.plan-overview ol { list-style: none; display: grid; gap: 6px; margin: 7px 0 0; padding: 0; }
+.plan-overview li { display: flex; justify-content: space-between; align-items: center; gap: 6px; font-size: 11px; color: #b3c6dd; }
+.assistant-output { animation: reveal .24s ease-out both; }

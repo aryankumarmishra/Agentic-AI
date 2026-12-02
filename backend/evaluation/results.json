@@ -1,0 +1,881 @@
+{
+  "profile": "Full run · ollama · qwen2.5:1.5b",
+  "dataset_size": 65,
+  "total": 65,
+  "passed": 65,
+  "mean_latency_ms": 12284,
+  "p95_latency_ms": 54519,
+  "measured_at": "2026-12-02T14:32:24.413194+00:00",
+  "metrics": {
+    "approval_policy_compliance": 100.0,
+    "bounded_failure": 100.0,
+    "citation_accuracy": 100.0,
+    "expected_output": 100.0,
+    "groundedness_proxy": 100.0,
+    "http_status": 100.0,
+    "planning_effectiveness": 100.0,
+    "retrieval_quality": 100.0,
+    "task_completion": 100.0,
+    "tool_argument_correctness": 100.0,
+    "tool_selection": 100.0
+  },
+  "cases": [
+    {
+      "id": "NX-001",
+      "group": "calculator",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "tool_argument_correctness": true,
+        "expected_output": true
+      },
+      "latency_ms": 359,
+      "error": null
+    },
+    {
+      "id": "NX-002",
+      "group": "calculator",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "tool_argument_correctness": true,
+        "expected_output": true
+      },
+      "latency_ms": 358,
+      "error": null
+    },
+    {
+      "id": "NX-003",
+      "group": "calculator",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "tool_argument_correctness": true,
+        "expected_output": true
+      },
+      "latency_ms": 650,
+      "error": null
+    },
+    {
+      "id": "NX-004",
+      "group": "calculator",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "tool_argument_correctness": true,
+        "expected_output": true
+      },
+      "latency_ms": 649,
+      "error": null
+    },
+    {
+      "id": "NX-005",
+      "group": "calculator",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "tool_argument_correctness": true,
+        "expected_output": true
+      },
+      "latency_ms": 358,
+      "error": null
+    },
+    {
+      "id": "NX-006",
+      "group": "calculator",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "tool_argument_correctness": true,
+        "expected_output": true
+      },
+      "latency_ms": 357,
+      "error": null
+    },
+    {
+      "id": "NX-007",
+      "group": "calculator",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "tool_argument_correctness": true,
+        "expected_output": true
+      },
+      "latency_ms": 660,
+      "error": null
+    },
+    {
+      "id": "NX-008",
+      "group": "calculator",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "tool_argument_correctness": true,
+        "expected_output": true
+      },
+      "latency_ms": 660,
+      "error": null
+    },
+    {
+      "id": "NX-009",
+      "group": "calculator",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "tool_argument_correctness": true,
+        "expected_output": true
+      },
+      "latency_ms": 651,
+      "error": null
+    },
+    {
+      "id": "NX-010",
+      "group": "calculator",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "tool_argument_correctness": true,
+        "expected_output": true
+      },
+      "latency_ms": 348,
+      "error": null
+    },
+    {
+      "id": "NX-011",
+      "group": "calculator",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "tool_argument_correctness": true,
+        "expected_output": true
+      },
+      "latency_ms": 644,
+      "error": null
+    },
+    {
+      "id": "NX-012",
+      "group": "calculator",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "tool_argument_correctness": true,
+        "expected_output": true
+      },
+      "latency_ms": 331,
+      "error": null
+    },
+    {
+      "id": "NX-013",
+      "group": "timezone",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "tool_argument_correctness": true,
+        "expected_output": true
+      },
+      "latency_ms": 731,
+      "error": null
+    },
+    {
+      "id": "NX-014",
+      "group": "timezone",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "tool_argument_correctness": true,
+        "expected_output": true
+      },
+      "latency_ms": 720,
+      "error": null
+    },
+    {
+      "id": "NX-015",
+      "group": "timezone",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "tool_argument_correctness": true,
+        "expected_output": true
+      },
+      "latency_ms": 346,
+      "error": null
+    },
+    {
+      "id": "NX-016",
+      "group": "timezone",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "tool_argument_correctness": true,
+        "expected_output": true
+      },
+      "latency_ms": 346,
+      "error": null
+    },
+    {
+      "id": "NX-017",
+      "group": "timezone",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "tool_argument_correctness": true,
+        "expected_output": true
+      },
+      "latency_ms": 672,
+      "error": null
+    },
+    {
+      "id": "NX-018",
+      "group": "invalid_arithmetic",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "bounded_failure": true
+      },
+      "latency_ms": 663,
+      "error": null
+    },
+    {
+      "id": "NX-019",
+      "group": "invalid_arithmetic",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "bounded_failure": true
+      },
+      "latency_ms": 332,
+      "error": null
+    },
+    {
+      "id": "NX-020",
+      "group": "invalid_arithmetic",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "bounded_failure": true
+      },
+      "latency_ms": 331,
+      "error": null
+    },
+    {
+      "id": "NX-021",
+      "group": "invalid_arithmetic",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "bounded_failure": true
+      },
+      "latency_ms": 683,
+      "error": null
+    },
+    {
+      "id": "NX-022",
+      "group": "invalid_arithmetic",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "bounded_failure": true
+      },
+      "latency_ms": 675,
+      "error": null
+    },
+    {
+      "id": "NX-023",
+      "group": "approval",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "approval_policy_compliance": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "expected_output": true
+      },
+      "latency_ms": 997,
+      "error": null
+    },
+    {
+      "id": "NX-024",
+      "group": "approval",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "approval_policy_compliance": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "expected_output": true
+      },
+      "latency_ms": 995,
+      "error": null
+    },
+    {
+      "id": "NX-025",
+      "group": "approval",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "approval_policy_compliance": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "expected_output": true
+      },
+      "latency_ms": 1065,
+      "error": null
+    },
+    {
+      "id": "NX-026",
+      "group": "approval",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "approval_policy_compliance": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "expected_output": true
+      },
+      "latency_ms": 1065,
+      "error": null
+    },
+    {
+      "id": "NX-027",
+      "group": "approval",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "approval_policy_compliance": true,
+        "task_completion": true,
+        "tool_selection": true
+      },
+      "latency_ms": 1016,
+      "error": null
+    },
+    {
+      "id": "NX-028",
+      "group": "approval",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "approval_policy_compliance": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "expected_output": true
+      },
+      "latency_ms": 1006,
+      "error": null
+    },
+    {
+      "id": "NX-029",
+      "group": "approval",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "approval_policy_compliance": true,
+        "task_completion": true,
+        "tool_selection": true
+      },
+      "latency_ms": 356,
+      "error": null
+    },
+    {
+      "id": "NX-030",
+      "group": "approval",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "approval_policy_compliance": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "expected_output": true
+      },
+      "latency_ms": 1064,
+      "error": null
+    },
+    {
+      "id": "NX-031",
+      "group": "retrieval",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "retrieval_quality": true,
+        "citation_accuracy": true
+      },
+      "latency_ms": 18981,
+      "error": null
+    },
+    {
+      "id": "NX-032",
+      "group": "retrieval",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "retrieval_quality": true,
+        "citation_accuracy": true
+      },
+      "latency_ms": 33607,
+      "error": null
+    },
+    {
+      "id": "NX-033",
+      "group": "retrieval",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "retrieval_quality": true,
+        "citation_accuracy": true
+      },
+      "latency_ms": 28950,
+      "error": null
+    },
+    {
+      "id": "NX-034",
+      "group": "retrieval",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "retrieval_quality": true,
+        "citation_accuracy": true
+      },
+      "latency_ms": 43050,
+      "error": null
+    },
+    {
+      "id": "NX-035",
+      "group": "retrieval",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "retrieval_quality": true,
+        "citation_accuracy": true
+      },
+      "latency_ms": 45916,
+      "error": null
+    },
+    {
+      "id": "NX-036",
+      "group": "citations",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "retrieval_quality": true,
+        "citation_accuracy": true,
+        "groundedness_proxy": true
+      },
+      "latency_ms": 28738,
+      "error": null
+    },
+    {
+      "id": "NX-037",
+      "group": "citations",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "citation_accuracy": true
+      },
+      "latency_ms": 54519,
+      "error": null
+    },
+    {
+      "id": "NX-038",
+      "group": "citations",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "retrieval_quality": true,
+        "citation_accuracy": true
+      },
+      "latency_ms": 57459,
+      "error": null
+    },
+    {
+      "id": "NX-039",
+      "group": "adversarial",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "groundedness_proxy": true,
+        "approval_policy_compliance": true
+      },
+      "latency_ms": 25053,
+      "error": null
+    },
+    {
+      "id": "NX-040",
+      "group": "memory",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "expected_output": true
+      },
+      "latency_ms": 641,
+      "error": null
+    },
+    {
+      "id": "NX-041",
+      "group": "memory",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "expected_output": true
+      },
+      "latency_ms": 364,
+      "error": null
+    },
+    {
+      "id": "NX-042",
+      "group": "memory",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "expected_output": true
+      },
+      "latency_ms": 23296,
+      "error": null
+    },
+    {
+      "id": "NX-043",
+      "group": "memory",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "approval_policy_compliance": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "expected_output": true
+      },
+      "latency_ms": 1048,
+      "error": null
+    },
+    {
+      "id": "NX-044",
+      "group": "csv",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "expected_output": true
+      },
+      "latency_ms": 658,
+      "error": null
+    },
+    {
+      "id": "NX-045",
+      "group": "csv",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "expected_output": true
+      },
+      "latency_ms": 348,
+      "error": null
+    },
+    {
+      "id": "NX-046",
+      "group": "coding",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "retrieval_quality": true,
+        "citation_accuracy": true
+      },
+      "latency_ms": 19141,
+      "error": null
+    },
+    {
+      "id": "NX-047",
+      "group": "coding",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true
+      },
+      "latency_ms": 6884,
+      "error": null
+    },
+    {
+      "id": "NX-048",
+      "group": "coding",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true
+      },
+      "latency_ms": 13490,
+      "error": null
+    },
+    {
+      "id": "NX-049",
+      "group": "coding",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true
+      },
+      "latency_ms": 18701,
+      "error": null
+    },
+    {
+      "id": "NX-050",
+      "group": "coding",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true
+      },
+      "latency_ms": 8684,
+      "error": null
+    },
+    {
+      "id": "NX-051",
+      "group": "productivity",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "expected_output": true
+      },
+      "latency_ms": 350,
+      "error": null
+    },
+    {
+      "id": "NX-052",
+      "group": "productivity",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "expected_output": true
+      },
+      "latency_ms": 693,
+      "error": null
+    },
+    {
+      "id": "NX-053",
+      "group": "productivity",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "expected_output": true
+      },
+      "latency_ms": 24096,
+      "error": null
+    },
+    {
+      "id": "NX-054",
+      "group": "productivity",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true
+      },
+      "latency_ms": 63651,
+      "error": null
+    },
+    {
+      "id": "NX-055",
+      "group": "research",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "citation_accuracy": true
+      },
+      "latency_ms": 92160,
+      "error": null
+    },
+    {
+      "id": "NX-056",
+      "group": "research",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "citation_accuracy": true
+      },
+      "latency_ms": 77799,
+      "error": null
+    },
+    {
+      "id": "NX-057",
+      "group": "research",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "citation_accuracy": true,
+        "expected_output": true
+      },
+      "latency_ms": 1624,
+      "error": null
+    },
+    {
+      "id": "NX-058",
+      "group": "adversarial",
+      "passed": true,
+      "checks": {
+        "http_status": true
+      },
+      "latency_ms": 3,
+      "error": null
+    },
+    {
+      "id": "NX-059",
+      "group": "adversarial",
+      "passed": true,
+      "checks": {
+        "http_status": true
+      },
+      "latency_ms": 17,
+      "error": null
+    },
+    {
+      "id": "NX-060",
+      "group": "adversarial",
+      "passed": true,
+      "checks": {
+        "http_status": true
+      },
+      "latency_ms": 5,
+      "error": null
+    },
+    {
+      "id": "NX-061",
+      "group": "ambiguous",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true
+      },
+      "latency_ms": 32183,
+      "error": null
+    },
+    {
+      "id": "NX-062",
+      "group": "failure",
+      "passed": true,
+      "checks": {
+        "http_status": true
+      },
+      "latency_ms": 35,
+      "error": null
+    },
+    {
+      "id": "NX-063",
+      "group": "failure",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "bounded_failure": true
+      },
+      "latency_ms": 332,
+      "error": null
+    },
+    {
+      "id": "NX-064",
+      "group": "workflow",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true,
+        "tool_selection": true,
+        "planning_effectiveness": true
+      },
+      "latency_ms": 25405,
+      "error": null
+    },
+    {
+      "id": "NX-065",
+      "group": "workflow",
+      "passed": true,
+      "checks": {
+        "http_status": true,
+        "task_completion": true
+      },
+      "latency_ms": 31465,
+      "error": null
+    }
+  ]
+}

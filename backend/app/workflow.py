@@ -194,7 +194,7 @@ def gate(state: State):
                                 risk=tool.risk, args=args, binding=binding, status="pending")
             db.add(approval)
             db.flush()
-            record(db, task_id, "approval", approval_id=approval.id, risk=tool.risk, agent=tool.agent,
+            record(db, task_id, "approval", approval_id=approval.id, risk=tool.risk, agent=tool.agent, step=index,
                    tool=tool.name, message=tool.description)
         if approval.status == "pending":
             db.execute(update(Task).where(Task.id == task_id, Task.status == "running")

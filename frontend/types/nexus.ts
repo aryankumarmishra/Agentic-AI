@@ -1,0 +1,26 @@
+export type Preferences = { retention_days?: number; disabled_tools?: string[]; theme?: "midnight" | "contrast"; model?: string | null };
+export type Account = { id: string; email: string; demo: boolean; preferences: Preferences };
+export type Step = { title: string; agent: string; tool?: string };
+export type Citation = { title: string; locator?: string; url?: string; text?: string; document_id?: string; score?: number };
+export type Task = { id: string; objective: string; status: string; plan: Step[]; answer?: string; error?: string;
+  citations: Citation[]; created_at: string; started_at?: string; finished_at?: string; scheduled_at?: string; workspace: string };
+export type ExecutionEvent = { id: number; kind: string; created_at: string; data: {
+  message?: string; agent?: string; tool?: string; step?: number; latency_ms?: number; steps?: Step[];
+  approval_id?: string; decision?: string; code?: string; inputs?: Record<string, unknown>; source_count?: number;
+} };
+export type Doc = { id: string; filename: string; media_type: string; size: number; status: string; progress: number;
+  created_at: string; error?: string; source?: string; passages?: Citation[] };
+export type Approval = { id: string; task_id: string; tool: string; action: string; risk: string;
+  args: Record<string, unknown>; status: string; data: string; outcome: string; destination: string; consequence: string; created_at: string };
+export type Memory = { id: string; category: string; content: string; created_at: string; expires_at: string; score?: number };
+export type Agent = { name: string; description: string };
+export type Tool = { name: string; description: string; risk: string; enabled: boolean; demo: boolean; input_schema: Record<string, unknown> };
+export type Todo = { id: string; title: string; due?: string; done: boolean };
+export type Models = { provider: string; configured?: string; available: string[]; online: boolean; reason?: string; context?: number };
+export type Integrations = { google_available: boolean; google_connected: boolean; sandbox_available: boolean; search_provider: string; embedding_model: string };
+export type Evaluation = { total: number; passed: number; mean_latency_ms: number; metrics: Record<string, number | null>; profile: string };
+export type Analytics = { total: number; counts: Record<string, number>; completion_rate: number; error_rate: number;
+  approval_rate: number; latency_ms: number; tools: { name: string; count: number }[]; series: { date: string; count: number }[];
+  memory_retrievals: number; output_tokens: number; evaluation?: Evaluation };
+export type Objective = { objective: string; document_ids?: string[]; use_memory?: boolean; workspace?: "command" | "coding"; language?: string;
+  tool?: string; arguments?: Record<string, unknown>; parent_task?: string; scheduled_at?: string };

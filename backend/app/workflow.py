@@ -1,3 +1,4 @@
+import ast
 import asyncio
 import json
 import logging
@@ -126,13 +127,12 @@ async def plan(state: State):
         steps = []
     elif settings().llm_provider != "tools":
         try:
-            schema = ModelPlan.model_json_schema()
             raw, tokens = await Provider(state["inputs"].get("model")).complete(
                 "Return JSON with a steps array of at most 3 steps. Each step has title, tool, args. "
                 "Only select a tool when the objective explicitly requests it. "
                 "Available tools: calculator(expression), datetime(timezone), web_search(query), github_read(repository). "
                 "For writing, coding and general questions return an empty steps array.",
-                json.dumps({"objective": objective[:4000]}), schema=schema, max_tokens=300,
+                json.dumps({"objective": objective[:4000]}), response_format="json", max_tokens=300,
             )
             audit(task_id, "model_usage", phase="planning", output_tokens=tokens)
             for proposed in ModelPlan.model_validate_json(raw).steps:
@@ -293,6 +293,16 @@ def observe(state: State):
     return result_state
 
 
+# Wire constraints stay small enough for Ollama's CPU grammar engine. Python
+# validates type and size against WritingResult before displaying a proposal.
+CODE_RESPONSE_FORMAT = {
+    "type": "object",
+    "properties": {"answer": {"type": "string"}, "proposed_code": {"type": "string"}},
+    "required": ["answer", "proposed_code"],
+    "additionalProperties": False,
+}
+
+
 class WritingResult(BaseModel):
     answer: str = Field(min_length=1, max_length=16_000)
     proposed_code: str | None = Field(default=None, max_length=20_000)
@@ -363,9 +373,13 @@ async def verify(state: State):
             "When users ask for a day-by-day plan, list each requested day with specific activities."
         )
         if is_code:
-            system += " Return JSON with answer (Markdown explanation) and proposed_code (complete revised source or null)."
+            system += (
+                " Return a JSON object with answer (Markdown explanation) and proposed_code. "
+                "When requesting a correction or generation, put the complete revised source in proposed_code without "
+                "Markdown fences. Use an empty string only when no code change is needed."
+            )
         raw, count = await Provider(state["inputs"].get("model")).complete(system, json.dumps(payload, ensure_ascii=False),
-                                               schema=WritingResult.model_json_schema() if is_code else None,
+                                               response_format=CODE_RESPONSE_FORMAT if is_code else None,
                                                max_tokens=1050 if is_code else 720)
         audit(task_id, "model_usage", phase="verification", output_tokens=count)
         if not raw.strip():
@@ -374,7 +388,15 @@ async def verify(state: State):
             parsed = WritingResult.model_validate_json(raw)
             answer = parsed.answer
             if parsed.proposed_code:
-                audit(task_id, "code_proposal", code=parsed.proposed_code)
+                language = state["inputs"].get("arguments", {}).get("language", state["inputs"].get("language"))
+                try:
+                    if language in {"python", "py"}:
+                        ast.parse(parsed.proposed_code)
+                except SyntaxError:
+                    audit(task_id, "notice", message="The proposed Python source failed syntax validation")
+                    answer += "\n\nThe proposed Python source did not pass syntax validation."
+                else:
+                    audit(task_id, "code_proposal", code=parsed.proposed_code)
         else:
             answer = raw[:16_000]
         unsupported = [i for i in re.findall(r"\[(\d+)\]", answer) if not 1 <= int(i) <= len(sources)]

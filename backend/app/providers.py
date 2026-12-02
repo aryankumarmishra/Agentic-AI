@@ -18,7 +18,7 @@ class Provider:
         self.base = (cfg.ollama_base_url if self.kind == "ollama" else cfg.llm_base_url).rstrip("/")
         self.headers = {"Authorization": f"Bearer {cfg.llm_api_key}"} if cfg.llm_api_key else {}
 
-    async def complete(self, system, prompt, *, schema=None, max_tokens=1000):
+    async def complete(self, system, prompt, *, response_format=None, max_tokens=1000):
         cfg = settings()
         if self.kind == "tools":
             raise ModelUnavailable("Model inference is disabled. Set LLM_PROVIDER=ollama to enable it.")
@@ -31,12 +31,12 @@ class Provider:
             path = "/api/chat"
             body = {"model": self.model, "messages": messages, "stream": False, "think": False,
                     "options": {"temperature": 0.1, "num_ctx": cfg.model_context, "num_predict": max_tokens}}
-            if schema:
-                body["format"] = schema
+            if response_format:
+                body["format"] = response_format
         else:
             path = "/chat/completions"
             body = {"model": self.model, "messages": messages, "temperature": 0.1, "max_tokens": max_tokens}
-            if schema:
+            if response_format:
                 body["response_format"] = {"type": "json_object"}
         for attempt in range(2):
             try:

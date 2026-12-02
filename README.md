@@ -10,7 +10,7 @@ NEXUS AI is an agentic personal assistant with durable execution, source citatio
 
 ![NEXUS command centre running a workflow](docs/screenshots/command.webp)
 
-[Inspect the execution graph](docs/screenshots/workflow.webp)
+[Inspect the execution graph](docs/screenshots/workflow.webp) · [View a live Ollama code review in Monaco](docs/screenshots/coding.webp)
 
 ## What you can do
 
@@ -127,7 +127,7 @@ npx playwright install chromium
 npm run e2e
 ```
 
-The tests cover approval before execution, rejection, changed arguments, duplicate approvals, lifespan restart, tenant isolation, cancellation, untrusted documents, bounded retry with replanning, demo restrictions, and browser flows. Browser screenshots use the running application. The local check passed nine backend tests, four component tests, and five Playwright tests. A separate PostgreSQL smoke test resumed a pending approval after a FastAPI process restart. Another verified page-level citations on an uploaded research paper. [Lewis et al., Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](https://arxiv.org/abs/2005.11401)
+The tests cover approval before execution, rejection, changed arguments, duplicate approvals, lifespan restart, tenant isolation, cancellation, untrusted documents, bounded retry with replanning, demo restrictions, and browser flows. Browser screenshots use the running application. The local check passed ten backend tests, four component tests, and five Playwright tests. A separate PostgreSQL smoke test resumed a pending approval after a FastAPI process restart. Another verified page-level citations on an uploaded research paper. [Lewis et al., Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](https://arxiv.org/abs/2005.11401)
 
 ## Security boundaries and roadmap
 

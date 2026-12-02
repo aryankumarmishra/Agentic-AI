@@ -323,8 +323,9 @@ async def verify(state: State):
     audit(task_id, "agent_started", agent="Verification", message="Checking tool outputs and source references")
     successes = [result for result in state["results"] if result["ok"]]
     failed = [result for result in state["results"] if not result["ok"]]
+    by_relevance = sorted(successes, key=lambda result: result["tool"] != "document_search")
     citations = list({(source.get("url"), source.get("document_id"), source.get("locator"), source.get("text")): source
-                      for result in successes for source in result.get("citations", [])}.values())[:14]
+                      for result in by_relevance for source in result.get("citations", [])}.values())[:14]
     if state["inputs"].get("tool") and not successes:
         return {"error": render_results(successes, failed), "citations": []}
     if not successes and failed:
@@ -336,9 +337,23 @@ async def verify(state: State):
     if not needs_model:
         return {"answer": deterministic, "citations": citations}
     is_code = state["inputs"].get("workspace") == "coding"
-    payload = {"objective": state["objective"][:4000], "context": state["inputs"].get("context", "")[:3000],
-               "results": [{key: value for key, value in item.items() if key != "citations"} for item in successes],
-               "sources": [source | {"citation": f"[{i}]"} for i, source in enumerate(citations, 1)]}
+    sources = [
+        {"citation": f"[{index}]", "title": source["title"][:160], "location": source.get("locator"),
+         "excerpt": source.get("text", "")[:520]}
+        for index, source in enumerate(citations[:7], 1)
+    ]
+    observations = []
+    for item in successes:
+        result = {"tool": item["tool"], "summary": item["summary"]}
+        data = item.get("data", {})
+        if item["tool"] == "code_analysis":
+            result["findings"] = data.get("findings", [])[:16]
+            result["source"] = data.get("source", "")[:7000]
+        elif item["tool"] == "memory_retrieve":
+            result["memories"] = [entry["content"][:350] for entry in data.get("matches", [])[:4]]
+        observations.append(result)
+    payload = {"objective": state["objective"][:3000], "context": state["inputs"].get("context", "")[:1500],
+               "results": observations, "sources": sources}
     try:
         system = (
             "You are NEXUS AI, a precise personal assistant. Provide a practical, direct answer. "
@@ -349,9 +364,9 @@ async def verify(state: State):
         )
         if is_code:
             system += " Return JSON with answer (Markdown explanation) and proposed_code (complete revised source or null)."
-        raw, count = await Provider(state["inputs"].get("model")).complete(system, json.dumps(payload, ensure_ascii=False)[:14_000],
+        raw, count = await Provider(state["inputs"].get("model")).complete(system, json.dumps(payload, ensure_ascii=False),
                                                schema=WritingResult.model_json_schema() if is_code else None,
-                                               max_tokens=1150)
+                                               max_tokens=1050 if is_code else 720)
         audit(task_id, "model_usage", phase="verification", output_tokens=count)
         if not raw.strip():
             raise ModelUnavailable("The configured model returned an empty response.")
@@ -362,10 +377,10 @@ async def verify(state: State):
                 audit(task_id, "code_proposal", code=parsed.proposed_code)
         else:
             answer = raw[:16_000]
-        unsupported = [i for i in re.findall(r"\[(\d+)\]", answer) if not 1 <= int(i) <= len(citations)]
+        unsupported = [i for i in re.findall(r"\[(\d+)\]", answer) if not 1 <= int(i) <= len(sources)]
         if unsupported:
             audit(task_id, "notice", message="References without matching evidence were removed")
-            answer = re.sub(r"\[(\d+)\]", lambda m: m[0] if 1 <= int(m[1]) <= len(citations) else "", answer)
+            answer = re.sub(r"\[(\d+)\]", lambda m: m[0] if 1 <= int(m[1]) <= len(sources) else "", answer)
         if citations and not re.search(r"\[\d+\]", answer):
             answer += "\n\nRetrieved evidence: " + " ".join(f"[{i}]" for i in range(1, len(citations) + 1))
         return {"answer": redact(answer), "citations": citations}

@@ -52,6 +52,10 @@ class Provider:
                 if attempt == 0:
                     await asyncio.sleep(0.25)
                     continue
+            except httpx.TimeoutException:
+                raise ModelUnavailable(
+                    f"The {self.kind} model {self.model} exceeded the {cfg.inference_timeout_seconds:g}s inference timeout."
+                ) from None
             except (httpx.HTTPError, KeyError, ValueError, IndexError, TypeError):
                 break
         raise ModelUnavailable(f"The {self.kind} model {self.model} is unavailable. Check Settings.")
